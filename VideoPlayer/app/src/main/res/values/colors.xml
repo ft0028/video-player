@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NovaPlex Dark Palette -->
+    <color name="np_background">#FF121212</color>
+    <color name="np_surface">#FF1E1E1E</color>
+    <color name="np_surface2">#FF2A2A2A</color>
+    <color name="np_on_surface">#FFE0E0E0</color>
+    <color name="np_subtle">#FF9E9E9E</color>
+    <color name="np_divider">#FF2C2C2C</color>
+    <color name="np_orange">#FFFF6900</color>
+    <color name="np_orange_dim">#33FF6900</color>
+
+    <!-- Aliases used throughout layouts -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="accent">#FFFF6900</color>
+    <color name="accent_dim">#33FF6900</color>
+    <color name="surface">#FF1E1E1E</color>
+    <color name="surface_variant">#FF2A2A2A</color>
+    <color name="background">#FF121212</color>
+    <color name="on_surface">#FFE0E0E0</color>
+    <color name="on_surface_secondary">#FF9E9E9E</color>
+    <color name="divider">#FF2C2C2C</color>
+    <color name="overlay">#CC000000</color>
+    <color name="player_control_bg">#99000000</color>
+    <color name="seek_bar_played">#FFFF6900</color>
+    <color name="seek_bar_buffered">#66FF6900</color>
+    <color name="seek_bar_unplayed">#33FFFFFF</color>
+    <color name="gesture_overlay">#66000000</color>
+    <color name="download_progress">#FFFF6900</color>
+    <color name="icon_tint">#FFE0E0E0</color>
+    <color name="chip_selected">#FFFF6900</color>
+    <color name="chip_unselected">#FF2A2A2A</color>
+</resources>

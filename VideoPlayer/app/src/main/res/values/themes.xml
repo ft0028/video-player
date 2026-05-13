@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VideoPlayer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/np_orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/np_orange</item>
+        <item name="colorSurface">@color/np_surface</item>
+        <item name="colorSurfaceVariant">@color/np_surface2</item>
+        <item name="android:colorBackground">@color/np_background</item>
+        <item name="android:windowBackground">@color/np_background</item>
+        <item name="android:statusBarColor">@color/np_background</item>
+        <item name="android:navigationBarColor">@color/np_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.VideoPlayer.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.VideoPlayer.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:background">@color/np_surface</item>
+        <item name="colorSurface">@color/np_surface</item>
+        <item name="colorOnSurface">@color/np_on_surface</item>
+        <item name="colorPrimary">@color/np_orange</item>
+    </style>
+
+    <style name="Theme.VideoPlayer.Player" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Widget.VideoPlayer.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg_selector</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="chipStrokeWidth">0dp</item>
+    </style>
+</resources>

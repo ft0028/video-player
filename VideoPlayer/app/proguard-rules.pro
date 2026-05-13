@@ -1,0 +1,9 @@
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
+-keep class com.videoplayer.app.model.** { *; }
+-keep class androidx.media3.** { *; }
+-dontwarn androidx.media3.**
+-keep class com.google.common.** { *; }
+-dontwarn com.google.common.**
+-keep class okhttp3.** { *; }
+-dontwarn okhttp3.**

@@ -1,0 +1,5 @@
+attached_assets/
+*.tar.gz
+*.zip
+*.apk
+resources/

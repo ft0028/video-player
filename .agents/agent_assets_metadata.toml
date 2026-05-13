@@ -1,0 +1,20 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "J_M212UplO7SIhZh64qCJ"
+uri = "file://VideoPlayer.zip"
+type = "unspecified"
+title = "VideoPlayer Android Project (56 KB)"
+
+[[outputs]]
+id = "LuFgSvHl9-BlHoU88CKzw"
+uri = "file://VideoPlayer-release.zip"
+type = "unspecified"
+title = "VideoPlayer — APK + Source (8.9 MB)"
+
+[[outputs]]
+id = "41RHv2yerBYzN-V5pUt5n"
+uri = "file://NovaPlex_v2.tar.gz"
+type = "unspecified"
+title = "NovaPlex v2.0 APK (11 MB) — extract to get NovaPlex.apk"
